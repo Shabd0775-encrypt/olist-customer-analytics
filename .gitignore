@@ -1,0 +1,7 @@
+data/
+venv/
+olist.db
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+notebooks/Untitled.ipynb

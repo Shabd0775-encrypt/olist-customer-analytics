@@ -1,0 +1,7 @@
+segment,customers,avg_recency,avg_frequency,avg_monetary,total_revenue,pct_customers,pct_revenue
+Lapsed high-value,20611,335.33,1.0,298.23,6146895.24,22.1,40.0
+Recent high-value,14405,92.83,1.0,302.07,4351334.18,15.5,28.3
+Lapsed low-value,33582,337.48,1.0,72.47,2433588.47,36.1,15.8
+Recent one-time,21717,91.29,1.0,72.91,1583302.99,23.3,10.3
+Loyal high-value,2226,215.98,2.13,361.85,805482.1,2.4,5.2
+Repeat buyer,563,241.4,2.04,98.17,55272.46,0.6,0.4
