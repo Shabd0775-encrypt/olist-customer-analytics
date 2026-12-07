@@ -62,12 +62,17 @@ revenue 8x while retaining almost no customers.
 
 ## Repo structure
 
+data/        raw Olist CSVs, gzipped (see data/README.md for source and license)
 notebooks/   analysis notebook
-sql/         query files
 outputs/     charts and segment tables
 
 ## Reproducing
 
 pip install -r requirements.txt
-python load_data.py      # expects Olist CSVs in data/
+python load_data.py      # builds olist.db from the CSVs in data/
 jupyter notebook notebooks/01_exploration.ipynb
+
+## Data source
+
+[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce),
+licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
